@@ -167,7 +167,29 @@
                       "off": { "x": 622137, "y": 304800 },
                       "ext": { "cx": 1222515, "cy": 310243 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent2",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -179,7 +201,29 @@
                       "off": { "x": 1847227, "y": 632460 },
                       "ext": { "cx": 1213733, "cy": 658223 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent4",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -191,7 +235,25 @@
                       "off": { "x": 1205154, "y": 1288866 },
                       "ext": { "cx": 634512, "cy": 636089 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "fill": {
+                        "index": 2,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "effect": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "dk1" }
+                      }
+                    }
                   }
                 }
               ],
@@ -230,7 +292,29 @@
                       "off": { "x": 622137, "y": 304800 },
                       "ext": { "cx": 1222515, "cy": 310243 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent2",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -242,7 +326,29 @@
                       "off": { "x": 1847227, "y": 632460 },
                       "ext": { "cx": 1213733, "cy": 658223 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent4",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -254,7 +360,25 @@
                       "off": { "x": 1205154, "y": 1288866 },
                       "ext": { "cx": 634512, "cy": 636089 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "fill": {
+                        "index": 2,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "effect": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "dk1" }
+                      }
+                    }
                   }
                 }
               ],
@@ -290,7 +414,29 @@
                       "off": { "x": 622137, "y": 304800 },
                       "ext": { "cx": 1222515, "cy": 310243 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent2",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -303,7 +449,29 @@
                       "off": { "x": 1847227, "y": 632460 },
                       "ext": { "cx": 1213733, "cy": 658223 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent4",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -316,7 +484,25 @@
                       "off": { "x": 1205154, "y": 1288866 },
                       "ext": { "cx": 634512, "cy": 636089 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "fill": {
+                        "index": 2,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "effect": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "dk1" }
+                      }
+                    }
                   }
                 }
               ],
@@ -351,7 +537,29 @@
                       "off": { "x": 622137, "y": 304800 },
                       "ext": { "cx": 1222515, "cy": 310243 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent2",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent2" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -364,7 +572,29 @@
                       "off": { "x": 1847227, "y": 632460 },
                       "ext": { "cx": 1213733, "cy": 658223 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 2,
+                        "color": {
+                          "type": "theme",
+                          "value": "accent4",
+                          "transforms": [ { "type": "shade", "value": 15 } ]
+                        }
+                      },
+                      "fill": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "effect": {
+                        "index": 0,
+                        "color": { "type": "theme", "value": "accent4" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "lt1" }
+                      }
+                    }
                   }
                 },
                 {
@@ -377,7 +607,25 @@
                       "off": { "x": 1205154, "y": 1288866 },
                       "ext": { "cx": 634512, "cy": 636089 }
                     },
-                    "preset": "rect"
+                    "preset": "rect",
+                    "style": {
+                      "line": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "fill": {
+                        "index": 2,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "effect": {
+                        "index": 1,
+                        "color": { "type": "theme", "value": "accent5" }
+                      },
+                      "font": {
+                        "index": "minor",
+                        "color": { "type": "theme", "value": "dk1" }
+                      }
+                    }
                   }
                 }
               ],
@@ -458,10 +706,10 @@
     "name": "Office Theme",
     "colorScheme": {
       "name": "Office",
-      "lt1": { "type": "system", "value": "window" },
       "dk1": { "type": "system", "value": "windowText" },
-      "lt2": { "type": "srgb", "value": "E8E8E8" },
+      "lt1": { "type": "system", "value": "window" },
       "dk2": { "type": "srgb", "value": "0E2841" },
+      "lt2": { "type": "srgb", "value": "E8E8E8" },
       "accent1": { "type": "srgb", "value": "156082" },
       "accent2": { "type": "srgb", "value": "E97132" },
       "accent3": { "type": "srgb", "value": "196B24" },

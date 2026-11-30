@@ -1,10 +1,10 @@
 import { Element } from '@borgar/simple-xml';
-import type { Graphic, GraphicBitmap, GraphicChart, GraphicConnectionShape, GraphicGroup, GraphicShape } from '@jsfkit/types';
+import type { Graphic, GraphicBitmap, GraphicChart, GraphicConnectionShape, GraphicGroup, GraphicShape, Shape } from '@jsfkit/types';
 import { boolAttr } from '../../utils/attr.ts';
 import { readTransforms } from './readTransforms.ts';
 import { getFirstChild } from '../../utils/getFirstChild.ts';
 import { readShapeProperties } from './readShapeProperties.ts';
-// import { readShapeStyle } from './readShapeStyle.ts';
+import { readShapeStyle } from './readShapeStyle.ts';
 import { readTextBody } from './readTextBody.ts';
 import type { ConversionContext } from '../../ConversionContext.ts';
 import { addProp } from '../../utils/addProp.ts';
@@ -24,6 +24,13 @@ export function seekXmlNs (node: Element, prefix: string): string | null {
     c = c.parentNode;
   } while (c instanceof Element);
   return null;
+}
+
+/** Read a shape's or connector's properties (`spPr`) and its style (`style`) as one `Shape`. */
+function readShapeWithStyle (elm: Element, context: ConversionContext): Shape | undefined {
+  const shape = readShapeProperties(getFirstChild(elm, 'spPr'), context);
+  const style = readShapeStyle(getFirstChild(elm, 'style'), context);
+  return style ? { ...shape, style } : shape;
 }
 
 export function readGraphicContent (parent: Element, context: ConversionContext): Graphic[] {
@@ -73,9 +80,8 @@ export function readGraphicContent (parent: Element, context: ConversionContext)
         out.id = cNvPr.getAttribute('id') ?? '';
         out.name = cNvPr.getAttribute('name') ?? '';
       }
-      addProp(out, 'shape', readShapeProperties(getFirstChild(d, 'spPr'), context));
+      addProp(out, 'shape', readShapeWithStyle(d, context));
       addProp(out, 'text', readTextBody(getFirstChild(d, 'txBody'), context));
-      // addProp(out, 'style', readShapeStyle(getFirstChild(d, 'style'), context));
       content.push(out);
     }
 
@@ -92,9 +98,8 @@ export function readGraphicContent (parent: Element, context: ConversionContext)
         out.id = cNvPr.getAttribute('id') ?? '';
         out.name = cNvPr.getAttribute('name') ?? '';
       }
-      addProp(out, 'shape', readShapeProperties(getFirstChild(d, 'spPr'), context));
+      addProp(out, 'shape', readShapeWithStyle(d, context));
       addProp(out, 'text', readTextBody(getFirstChild(d, 'txBody'), context));
-      // addProp(out, 'style', readShapeStyle(getFirstChild(d, 'style'), context));
       content.push(out);
     }
 

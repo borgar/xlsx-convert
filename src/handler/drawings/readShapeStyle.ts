@@ -1,22 +1,17 @@
 import type { Element } from '@borgar/simple-xml';
-import type { Color } from '@jsfkit/types';
+import type { FontStyleIndex, ShapeStyle } from '@jsfkit/types';
 import { attr, numAttr } from '../../utils/attr.ts';
 import type { ConversionContext } from '../../ConversionContext.ts';
 import { readColor } from '../../color/readColor.ts';
 import { getFirstChild } from '../../utils/getFirstChild.ts';
 
-type FontIndex = ('major' | 'minor' | 'none');
-
-type ShapeStyle = {
-  line?: { color: Color, index: number },
-  fill?: { color: Color, index: number },
-  effect?: { color: Color, index: number },
-  font?: { color: Color, index: FontIndex },
-};
-
-export function readShapeStyle (elm: Element | null, context: ConversionContext): ShapeStyle {
+/**
+ * Read a shape's style (`xdr:style`): its references to the theme's line, fill, effect, and font
+ * styles, each with a color. A reference without a color is left out.
+ */
+export function readShapeStyle (elm: Element | null | undefined, context: ConversionContext): ShapeStyle | undefined {
+  if (elm?.tagName !== 'style') { return; }
   const props: ShapeStyle = {};
-  if (!elm) { return props; }
 
   // All of these share the same structure:
   // - An idx property denoting behavior/index
@@ -60,12 +55,12 @@ export function readShapeStyle (elm: Element | null, context: ConversionContext)
       // idx: Specifies the identifier of the font to reference.
       // idx: ST_FontCollectionIndex: [ 'major', 'minor', 'none' ]
       const color = readColor(getFirstChild(d), context.theme);
-      const fontIndex = attr(d, 'idx') as (FontIndex | undefined);
+      const fontIndex = attr(d, 'idx') as (FontStyleIndex | undefined);
       if (color && fontIndex) {
         props.font = { index: fontIndex, color };
       }
     }
   });
 
-  return props;
+  return (props.line || props.fill || props.effect || props.font) ? props : undefined;
 }

@@ -27,7 +27,29 @@
                   "off": { "x": 292100, "y": 76200 },
                   "ext": { "cx": 1066800, "cy": 1066800 }
                 },
-                "preset": "ellipse"
+                "preset": "ellipse",
+                "style": {
+                  "line": {
+                    "index": 2,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "fill": {
+                    "index": 1,
+                    "color": { "type": "theme", "value": "accent1" }
+                  },
+                  "effect": {
+                    "index": 0,
+                    "color": { "type": "theme", "value": "accent1" }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
+                }
               }
             }
           ]

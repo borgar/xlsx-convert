@@ -186,6 +186,24 @@
                   },
                   "join": "round",
                   "tail": { "type": "arrow" }
+                },
+                "style": {
+                  "line": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "fill": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "effect": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "tx1" }
+                  }
                 }
               }
             }
@@ -209,7 +227,25 @@
                   "ext": { "cx": 1640130, "cy": 296502 }
                 },
                 "preset": "rect",
-                "fill": { "type": "none" }
+                "fill": { "type": "none" },
+                "style": {
+                  "line": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "fill": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "effect": {
+                    "index": 0,
+                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "tx1" }
+                  }
+                }
               },
               "text": {
                 "p": [ { "text": "Image in a cell" } ],
