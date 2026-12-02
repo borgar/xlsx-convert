@@ -42,13 +42,22 @@ export function boolAttr<T = boolean | null> (
   return v == null ? fallBack : v === 'true' || !!+v;
 }
 
+/**
+ * Read a DrawingML percentage attribute as a percentage. Transitional OOXML writes these in
+ * thousandths of a percent (`"110000"`), and Strict OOXML as a percentage with a sign
+ * (`"110%"`).
+ */
 export function dmlPercentAttr<T = number | null> (
   node: Element,
   name: string,
   fallBack: T = null as unknown as T,
 ): number | T {
   const v = attr(node, name);
-  return v == null ? fallBack : +v * 0.001;
+  if (v == null) {
+    return fallBack;
+  }
+  const n = v.endsWith('%') ? +v.slice(0, -1) : +v * 0.001;
+  return Number.isFinite(n) ? n : fallBack;
 }
 
 export function numStrAttr<T = number | null> (

@@ -64,33 +64,8 @@ describe('convertBinary', () => {
           version: '16.0300',
         },
       },
-      theme: {
-        name: 'Office Theme',
-        colorScheme: {
-          name: 'Office',
-          dk1: { type: 'system', value: 'windowText' },
-          lt1: { type: 'system', value: 'window' },
-          dk2: { type: 'srgb', value: '44546A' },
-          lt2: { type: 'srgb', value: 'E7E6E6' },
-          accent1: { type: 'srgb', value: '4472C4' },
-          accent2: { type: 'srgb', value: 'ED7D31' },
-          accent3: { type: 'srgb', value: 'A5A5A5' },
-          accent4: { type: 'srgb', value: 'FFC000' },
-          accent5: { type: 'srgb', value: '5B9BD5' },
-          accent6: { type: 'srgb', value: '70AD47' },
-          hlink: { type: 'srgb', value: '0563C1' },
-          folHlink: { type: 'srgb', value: '954F72' },
-        },
-        fontScheme: {
-          name: 'Office',
-          major: {
-            latin: { typeface: 'Calibri Light' },
-          },
-          minor: {
-            latin: { typeface: 'Calibri' },
-          },
-        },
-      },
+      // the theme is the same as the preset Office 2013–2022 theme, so only its key is kept
+      themeId: '166925',
     });
   });
 

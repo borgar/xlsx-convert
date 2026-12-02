@@ -1,6 +1,6 @@
 import type { Element } from '@borgar/simple-xml';
 import type { Color, ColorTransform } from '@jsfkit/types';
-import { attr, numAttr } from '../utils/attr.ts';
+import { attr, dmlPercentAttr, numAttr } from '../utils/attr.ts';
 
 /**
  * Reads colour transforms from a DrawingML colour element's children and returns them as a
@@ -15,7 +15,7 @@ function readTransforms (elm: Element): ColorTransform[] {
         tagName === 'gray' || tagName === 'inv') {
       transforms.push({ type: tagName });
     }
-    // Percentage-based operations (OOXML stores these as 1/1000th of a percent)
+    // Percentage-based operations
     else if (
       tagName === 'alpha' || tagName === 'alphaMod' || tagName === 'alphaOff' ||
       tagName === 'blue' || tagName === 'blueMod' || tagName === 'blueOff' ||
@@ -25,7 +25,7 @@ function readTransforms (elm: Element): ColorTransform[] {
       tagName === 'sat' || tagName === 'satMod' || tagName === 'satOff' ||
       tagName === 'lum' || tagName === 'lumMod' || tagName === 'lumOff' ||
       tagName === 'shade' || tagName === 'tint') {
-      transforms.push({ type: tagName, value: numAttr(opElm, 'val', 0) / 1000 } as ColorTransform);
+      transforms.push({ type: tagName, value: dmlPercentAttr(opElm, 'val', 0) } as ColorTransform);
     }
     // Degree-based operations (OOXML stores as 1/60,000th of a degree)
     else if (tagName === 'hue' || tagName === 'hueOff') {
@@ -52,21 +52,21 @@ export function readDrawingMLColor (elm: Element): Color | null {
     color = { type: 'srgb', value: attr(elm, 'val', '000000').toUpperCase() };
   }
   else if (tagName === 'scrgbClr') {
-    // OOXML scRGB values are stored as 1/1000th of a percent
+    // scRGB values are percentages
     color = {
       type: 'scrgb',
-      red: numAttr(elm, 'r', 0) / 1000,
-      green: numAttr(elm, 'g', 0) / 1000,
-      blue: numAttr(elm, 'b', 0) / 1000,
+      red: dmlPercentAttr(elm, 'r', 0),
+      green: dmlPercentAttr(elm, 'g', 0),
+      blue: dmlPercentAttr(elm, 'b', 0),
     };
   }
   else if (tagName === 'hslClr') {
-    // OOXML stores hue as 1/60,000th of a degree, saturation and lightness as 1/1000th of a percent
+    // OOXML stores hue as 1/60,000th of a degree, and saturation and lightness as percentages
     color = {
       type: 'hsl',
       hue: numAttr(elm, 'hue', 0) / 60000,
-      saturation: numAttr(elm, 'sat', 0) / 1000,
-      lightness: numAttr(elm, 'lum', 0) / 1000,
+      saturation: dmlPercentAttr(elm, 'sat', 0),
+      lightness: dmlPercentAttr(elm, 'lum', 0),
     };
   }
   else if (tagName === 'prstClr') {

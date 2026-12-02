@@ -7,6 +7,7 @@ import { handlerWorkbook } from './handler/workbook.ts';
 import { handlerSharedStrings } from './handler/sharedstrings.ts';
 import { handlerPersons } from './handler/persons.ts';
 import { handlerTheme } from './handler/theme.ts';
+import { findPresetThemeId } from './utils/matchesPresetTheme.ts';
 import { handlerAppdata } from './handler/appdata.ts';
 import { handlerStyles } from './handler/styles.ts';
 import { handlerRDStruct } from './handler/rdstuct.ts';
@@ -253,11 +254,18 @@ export async function convertBinary (
     }
   }
 
-  // theme
+  // theme: a theme that is the same as a preset Office theme is left out, and only the preset's key
+  // is kept. The key comes from the theme itself, because `defaultThemeVersion` may not match it.
   const theme = await xlsx.readRel(context, 'theme', handlerTheme);
   if (theme) {
     context.theme = theme;
-    wb.theme = theme;
+    const themeId = findPresetThemeId(theme, context.defaultThemeVersion);
+    if (themeId) {
+      wb.themeId = themeId;
+    }
+    else {
+      wb.theme = theme;
+    }
   }
 
   // convert styles to JSF format (styleDefs was read earlier for pivot numFmtId resolution)

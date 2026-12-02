@@ -55,6 +55,20 @@
                   "style": "pct5",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -82,6 +96,20 @@
                   "style": "pct10",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -109,6 +137,20 @@
                   "style": "pct20",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -136,6 +178,20 @@
                   "style": "pct25",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -163,6 +219,20 @@
                   "style": "pct30",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -190,6 +260,20 @@
                   "style": "pct40",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -217,6 +301,20 @@
                   "style": "pct50",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -244,6 +342,20 @@
                   "style": "pct60",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -271,6 +383,20 @@
                   "style": "pct70",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -298,6 +424,20 @@
                   "style": "pct75",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -325,6 +465,20 @@
                   "style": "pct80",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -352,6 +506,20 @@
                   "style": "pct90",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -379,6 +547,20 @@
                   "style": "ltDnDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -406,6 +588,20 @@
                   "style": "ltUpDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -433,6 +629,20 @@
                   "style": "dkDnDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -460,6 +670,20 @@
                   "style": "dkUpDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -487,6 +711,20 @@
                   "style": "wdDnDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -514,6 +752,20 @@
                   "style": "wdUpDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -541,6 +793,20 @@
                   "style": "ltVert",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -568,6 +834,20 @@
                   "style": "ltHorz",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -595,6 +875,20 @@
                   "style": "narVert",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -622,6 +916,20 @@
                   "style": "narHorz",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -649,6 +957,20 @@
                   "style": "dkVert",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -676,6 +998,20 @@
                   "style": "dkHorz",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -703,6 +1039,20 @@
                   "style": "dashDnDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -730,6 +1080,20 @@
                   "style": "dashUpDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -757,6 +1121,20 @@
                   "style": "dashHorz",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -784,6 +1162,20 @@
                   "style": "dashVert",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -811,6 +1203,20 @@
                   "style": "smConfetti",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -838,6 +1244,20 @@
                   "style": "lgConfetti",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -865,6 +1285,20 @@
                   "style": "zigZag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -892,6 +1326,20 @@
                   "style": "wave",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -919,6 +1367,20 @@
                   "style": "diagBrick",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -946,6 +1408,20 @@
                   "style": "horzBrick",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -973,6 +1449,20 @@
                   "style": "weave",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1000,6 +1490,20 @@
                   "style": "plaid",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1032,6 +1536,20 @@
                   "style": "divot",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1064,6 +1582,20 @@
                   "style": "dotGrid",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1096,6 +1628,20 @@
                   "style": "dotDmnd",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1128,6 +1674,20 @@
                   "style": "shingle",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1160,6 +1720,20 @@
                   "style": "trellis",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1192,6 +1766,20 @@
                   "style": "sphere",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1224,6 +1812,20 @@
                   "style": "smGrid",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1256,6 +1858,20 @@
                   "style": "lgGrid",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1288,6 +1904,20 @@
                   "style": "smCheck",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1320,6 +1950,20 @@
                   "style": "lgCheck",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1352,6 +1996,20 @@
                   "style": "openDmnd",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1384,6 +2042,20 @@
                   "style": "solidDmnd",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1416,6 +2088,20 @@
                   "style": "cross",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1448,6 +2134,20 @@
                   "style": "horz",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1480,6 +2180,20 @@
                   "style": "vert",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1512,6 +2226,20 @@
                   "style": "dnDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1544,6 +2272,20 @@
                   "style": "upDiag",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1576,6 +2318,20 @@
                   "style": "diagCross",
                   "fg": { "type": "theme", "value": "accent1" },
                   "bg": { "type": "theme", "value": "bg1" }
+                },
+                "style": {
+                  "line": {
+                    "index": 1,
+                    "color": {
+                      "type": "theme",
+                      "value": "accent1",
+                      "transforms": [ { "type": "shade", "value": 15 } ]
+                    }
+                  },
+                  "font": {
+                    "index": "minor",
+                    "color": { "type": "theme", "value": "lt1" }
+                  }
                 }
               }
             }
@@ -1681,33 +2437,7 @@
   ],
   "tables": [],
   "views": [ {} ],
-  "theme": {
-    "name": "Office Theme",
-    "colorScheme": {
-      "name": "Office",
-      "lt1": { "type": "system", "value": "window" },
-      "dk1": { "type": "system", "value": "windowText" },
-      "lt2": { "type": "srgb", "value": "E8E8E8" },
-      "dk2": { "type": "srgb", "value": "0E2841" },
-      "accent1": { "type": "srgb", "value": "156082" },
-      "accent2": { "type": "srgb", "value": "E97132" },
-      "accent3": { "type": "srgb", "value": "196B24" },
-      "accent4": { "type": "srgb", "value": "0F9ED5" },
-      "accent5": { "type": "srgb", "value": "A02B93" },
-      "accent6": { "type": "srgb", "value": "4EA72E" },
-      "hlink": { "type": "srgb", "value": "467886" },
-      "folHlink": { "type": "srgb", "value": "96607D" }
-    },
-    "fontScheme": {
-      "name": "Office",
-      "major": {
-        "latin": { "typeface": "Aptos Display" }
-      },
-      "minor": {
-        "latin": { "typeface": "Aptos Narrow" }
-      }
-    }
-  },
+  "themeId": "202300",
   "namedStyles": {
     "Normal": {
       "name": "Normal",
