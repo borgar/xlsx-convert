@@ -472,7 +472,7 @@ The tags emitted are as follows:
 | `cell-mdx` | OLAP cube (MDX) metadata on cell values
 | `cell-rtf` | Rich text in cells
 | `chart` | Charts that can't be converted, such as a stock chart without three or four series
-| `chart-chartex` | Extended (ChartEx) charts that aren't converted yet, such as region maps
+| `chart-chartex` | Extended (ChartEx) charts that aren't converted yet, such as region maps (see below)
 | `chart-pivot` | Pivot charts
 | `col-group` | Grouped columns
 | `data-validation` | Data validation
@@ -509,6 +509,11 @@ The tags emitted are as follows:
 | `workbook-lock` | Protected workbook
 | `workbook-meta` | Workbook properties
 | `workbook-meta-custom` | Workbook custom properties
+
+A region map isn't converted, but its ChartEx part is kept as it is: it's stored as a data URI in
+`Workbook.images`, under its part path (for example `xl/charts/chartEx1.xml`), and its drawing
+frame's `chartId` refers to it. Renderers find no chart under that ID, and writers can write the
+part back.
 
 As the capabilities of xlsx-convert grow, this list is expected to get smaller and eventually disappear.
 
