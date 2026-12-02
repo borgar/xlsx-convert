@@ -1,11 +1,13 @@
 import type { Document, Element as XMLElement } from '@borgar/simple-xml';
-import type { Theme, ThemeColorScheme, ThemeCustomColor, ThemeFontCollection } from '@jsfkit/types';
+import type { Fill, Theme, ThemeColorScheme, ThemeCustomColor, ThemeFontCollection, ThemeFormatScheme } from '@jsfkit/types';
 import { readDrawingMLColor } from '../color/readDrawingMLColor.ts';
 import { attr } from '../utils/attr.ts';
 import { getFirstChild } from '../utils/getFirstChild.ts';
 import type { ConversionContext } from '../ConversionContext.ts';
 import { addProp } from '../utils/addProp.ts';
 import { THEMES } from '@jsfkit/utils';
+import { readFill } from './drawings/readFill.ts';
+import { readLineProps } from './drawings/readLineProps.ts';
 
 const DEFAULT_FONT = 'Aptos Narrow';
 
@@ -40,6 +42,43 @@ function extractFontCollection (fontCollection: XMLElement) {
     }
   }
   return font;
+}
+
+/**
+ * Read the theme's format scheme (`a:fmtScheme`): its fill, background fill, and line styles.
+ * Effect styles aren't read.
+ *
+ * Shapes refer to these styles by their position in the list, so every entry must be kept.
+ * A fill that can't be read, such as a picture fill, is kept as no fill.
+ */
+function readFormatScheme (
+  fmtScheme: XMLElement | null | undefined,
+  context: ConversionContext,
+): ThemeFormatScheme | undefined {
+  if (!fmtScheme) {
+    return;
+  }
+  // a theme has no drawing relationships of its own, so picture fills aren't read
+  const ctx: ConversionContext = Object.create(context);
+  ctx.drawingRels = [];
+
+  const noFill: Fill = { type: 'none' };
+
+  const fills: Fill[] = fmtScheme.querySelectorAll('fillStyleLst > *')
+    .map(d => readFill(d, ctx) ?? noFill);
+
+  const backgroundFills: Fill[] = fmtScheme.querySelectorAll('bgFillStyleLst > *')
+    .map(d => readFill(d, ctx) ?? noFill);
+
+  const lines = fmtScheme.querySelectorAll('lnStyleLst > ln')
+    .map(d => readLineProps(d, ctx) ?? {});
+
+  return {
+    name: attr(fmtScheme, 'name', ''),
+    fills,
+    backgroundFills,
+    lines,
+  };
 }
 
 export function handlerTheme (dom: Document, context: ConversionContext): Theme {
@@ -91,33 +130,10 @@ export function handlerTheme (dom: Document, context: ConversionContext): Theme 
     }
   });
 
-  // const fmtScheme = getFirstChild(themeElements, 'fmtScheme');
-
-  // const fillStyleLst = getFirstChild(fmtScheme, 'fillStyleLst');
-  // const fillList = [];
-  // fillStyleLst?.children.forEach(d => {
-  //   const fill = readFill(d, ctx);
-  //   if (fill) { fillList.push(fill); }
-  // });
-  // theme.fillList = fillList;
-
-  // const bgFillStyleLst = getFirstChild(fmtScheme, 'bgFillStyleLst');
-  // const bgFillList = [];
-  // bgFillStyleLst?.children.forEach(d => {
-  //   const fill = readFill(d, ctx);
-  //   if (fill) { bgFillList.push(fill); }
-  // });
-  // theme.bgFillList = bgFillList;
-
-  // const lnStyleLst = getFirstChild(fmtScheme, 'lnStyleLst');
-  // const lineList = [];
-  // lnStyleLst?.children.forEach(d => {});
-  // theme.lineList = lineList;
-
-  // const effectStyleLst = getFirstChild(fmtScheme, 'effectStyleLst');
-  // const effectList = [];
-  // effectStyleLst?.children.forEach(d => {});
-  // theme.effectList = effectList;
+  const formatScheme = readFormatScheme(getFirstChild(themeElements, 'fmtScheme'), ctx);
+  if (formatScheme) {
+    theme.formatScheme = formatScheme;
+  }
 
   // const objectDefaults = dom.querySelector('theme > objectDefaults');
 

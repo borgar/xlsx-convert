@@ -26,11 +26,21 @@ export function seekXmlNs (node: Element, prefix: string): string | null {
   return null;
 }
 
-/** Read a shape's or connector's properties (`spPr`) and its style (`style`) as one `Shape`. */
+/**
+ * Read a shape's or connector's properties (`spPr`) and its style (`style`) as one `Shape`.
+ * A fill in the properties replaces the style's fill, and an outline without a fill hides the
+ * style's outline, so those parts of the style are left out, and so is a style left empty.
+ */
 function readShapeWithStyle (elm: Element, context: ConversionContext): Shape | undefined {
   const shape = readShapeProperties(getFirstChild(elm, 'spPr'), context);
   const style = readShapeStyle(getFirstChild(elm, 'style'), context);
-  return style ? { ...shape, style } : shape;
+  if (style && shape?.fill) {
+    delete style.fill;
+  }
+  if (style && shape?.line?.fill?.type === 'none') {
+    delete style.line;
+  }
+  return style && Object.keys(style).length ? { ...shape, style } : shape;
 }
 
 export function readGraphicContent (parent: Element, context: ConversionContext): Graphic[] {

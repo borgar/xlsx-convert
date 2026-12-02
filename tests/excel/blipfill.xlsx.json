@@ -34,20 +34,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -83,20 +75,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -132,20 +116,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -181,20 +157,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -237,20 +205,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -293,20 +253,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -349,20 +301,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -405,20 +349,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -466,20 +402,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -522,20 +450,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -578,20 +498,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -634,20 +546,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -690,20 +594,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -751,20 +647,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -812,20 +700,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -873,20 +753,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -934,20 +806,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -995,20 +859,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -1051,20 +907,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -1107,20 +955,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -1163,20 +1003,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -1219,20 +1051,12 @@
                 },
                 "style": {
                   "line": {
-                    "index": 2,
+                    "index": 1,
                     "color": {
                       "type": "theme",
                       "value": "accent1",
                       "transforms": [ { "type": "shade", "value": 15 } ]
                     }
-                  },
-                  "fill": {
-                    "index": 1,
-                    "color": { "type": "theme", "value": "accent1" }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "theme", "value": "accent1" }
                   },
                   "font": {
                     "index": "minor",
@@ -1256,33 +1080,7 @@
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
   "views": [ {} ],
-  "theme": {
-    "name": "Office Theme",
-    "colorScheme": {
-      "name": "Office",
-      "dk1": { "type": "system", "value": "windowText" },
-      "lt1": { "type": "system", "value": "window" },
-      "dk2": { "type": "srgb", "value": "0E2841" },
-      "lt2": { "type": "srgb", "value": "E8E8E8" },
-      "accent1": { "type": "srgb", "value": "156082" },
-      "accent2": { "type": "srgb", "value": "E97132" },
-      "accent3": { "type": "srgb", "value": "196B24" },
-      "accent4": { "type": "srgb", "value": "0F9ED5" },
-      "accent5": { "type": "srgb", "value": "A02B93" },
-      "accent6": { "type": "srgb", "value": "4EA72E" },
-      "hlink": { "type": "srgb", "value": "467886" },
-      "folHlink": { "type": "srgb", "value": "96607D" }
-    },
-    "fontScheme": {
-      "name": "Office",
-      "major": {
-        "latin": { "typeface": "Aptos Display" }
-      },
-      "minor": {
-        "latin": { "typeface": "Aptos Narrow" }
-      }
-    }
-  },
+  "themeId": "202300",
   "namedStyles": {
     "Normal": {
       "name": "Normal",

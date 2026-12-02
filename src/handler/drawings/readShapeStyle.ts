@@ -7,7 +7,11 @@ import { getFirstChild } from '../../utils/getFirstChild.ts';
 
 /**
  * Read a shape's style (`xdr:style`): its references to the theme's line, fill, effect, and font
- * styles, each with a color. A reference without a color is left out.
+ * styles, each with a color. A reference without a color is left out, and so is a line, fill, or
+ * effect reference to no style (index 0, or 1000 for a fill), because its color is never used.
+ *
+ * OOXML indexes are 1-based, and fill indexes from 1001 refer to the background fill styles. JSF
+ * indexes are 0-based, and a background fill is marked with `background`.
  */
 export function readShapeStyle (elm: Element | null | undefined, context: ConversionContext): ShapeStyle | undefined {
   if (elm?.tagName !== 'style') { return; }
@@ -25,8 +29,9 @@ export function readShapeStyle (elm: Element | null | undefined, context: Conver
       // attr: idx – Style Matrix Index [ST_StyleMatrixColumnIndex]
       // The idx attribute refers the index of a line style within the fillStyleLst element.
       const color = readColor(getFirstChild(d), context.theme);
-      if (color) {
-        props.line = { index: numAttr(d, 'idx'), color };
+      const index = numAttr(d, 'idx', 0);
+      if (color && index) {
+        props.line = { index: index - 1, color };
       }
     }
     else if (tagName === 'fillRef') {
@@ -40,15 +45,20 @@ export function readShapeStyle (elm: Element | null | undefined, context: Conver
       // The value 1001 corresponds to the first background fill style, 1002 to the
       // second background fill style, and so on.
       const color = readColor(getFirstChild(d), context.theme);
-      if (color) {
-        props.fill = { index: numAttr(d, 'idx'), color };
+      const index = numAttr(d, 'idx', 0);
+      if (color && index > 1000) {
+        props.fill = { index: index - 1001, color, background: true };
+      }
+      else if (color && index > 0 && index < 1000) {
+        props.fill = { index: index - 1, color };
       }
     }
     else if (tagName === 'effectRef') {
       // The idx attribute refers the index of an effect style within the `effectStyleLst`` element.
       const color = readColor(getFirstChild(d), context.theme);
-      if (color) {
-        props.effect = { index: numAttr(d, 'idx'), color };
+      const index = numAttr(d, 'idx', 0);
+      if (color && index) {
+        props.effect = { index: index - 1, color };
       }
     }
     else if (tagName === 'fontRef') {

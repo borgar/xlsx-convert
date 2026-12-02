@@ -188,18 +188,6 @@
                   "tail": { "type": "arrow" }
                 },
                 "style": {
-                  "line": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
-                  "fill": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
                   "font": {
                     "index": "minor",
                     "color": { "type": "theme", "value": "tx1" }
@@ -229,18 +217,6 @@
                 "preset": "rect",
                 "fill": { "type": "none" },
                 "style": {
-                  "line": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
-                  "fill": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
-                  "effect": {
-                    "index": 0,
-                    "color": { "type": "scrgb", "red": 0, "green": 0, "blue": 0 }
-                  },
                   "font": {
                     "index": "minor",
                     "color": { "type": "theme", "value": "tx1" }
@@ -351,6 +327,123 @@
       "minor": {
         "latin": { "typeface": "Tw Cen MT" }
       }
+    },
+    "formatScheme": {
+      "name": "Integral",
+      "fills": [
+        {
+          "type": "solid",
+          "bg": { "type": "theme", "value": "phClr" }
+        },
+        {
+          "type": "pathGradient",
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": {
+                "type": "theme",
+                "value": "phClr",
+                "transforms": [
+                  { "type": "tint", "value": 83 },
+                  { "type": "satMod", "value": 100 },
+                  { "type": "lumMod", "value": 100 }
+                ]
+              }
+            },
+            {
+              "offset": 100,
+              "color": {
+                "type": "theme",
+                "value": "phClr",
+                "transforms": [
+                  { "type": "tint", "value": 61 },
+                  { "type": "satMod", "value": 150 },
+                  { "type": "lumMod", "value": 100 }
+                ]
+              }
+            }
+          ],
+          "fillToRect": { "t": 100, "b": 100, "l": 100, "r": 100 },
+          "path": "circle",
+          "rotWithShape": true
+        },
+        {
+          "type": "pathGradient",
+          "colorStops": [
+            {
+              "offset": 0,
+              "color": {
+                "type": "theme",
+                "value": "phClr",
+                "transforms": [
+                  { "type": "tint", "value": 100 },
+                  { "type": "shade", "value": 85 },
+                  { "type": "satMod", "value": 100 },
+                  { "type": "lumMod", "value": 100 }
+                ]
+              }
+            },
+            {
+              "offset": 100,
+              "color": {
+                "type": "theme",
+                "value": "phClr",
+                "transforms": [
+                  { "type": "tint", "value": 90 },
+                  { "type": "shade", "value": 100 },
+                  { "type": "satMod", "value": 150 },
+                  { "type": "lumMod", "value": 100 }
+                ]
+              }
+            }
+          ],
+          "fillToRect": { "t": 100, "b": 100, "l": 100, "r": 100 },
+          "path": "circle",
+          "rotWithShape": true
+        }
+      ],
+      "backgroundFills": [
+        {
+          "type": "solid",
+          "bg": { "type": "theme", "value": "phClr" }
+        },
+        {
+          "type": "solid",
+          "bg": {
+            "type": "theme",
+            "value": "phClr",
+            "transforms": [
+              { "type": "tint", "value": 95 },
+              { "type": "shade", "value": 85 },
+              { "type": "satMod", "value": 125 }
+            ]
+          }
+        },
+        { "type": "none" }
+      ],
+      "lines": [
+        {
+          "width": 9525,
+          "fill": {
+            "type": "solid",
+            "bg": { "type": "theme", "value": "phClr" }
+          }
+        },
+        {
+          "width": 15875,
+          "fill": {
+            "type": "solid",
+            "bg": { "type": "theme", "value": "phClr" }
+          }
+        },
+        {
+          "width": 19050,
+          "fill": {
+            "type": "solid",
+            "bg": { "type": "theme", "value": "phClr" }
+          }
+        }
+      ]
     }
   },
   "namedStyles": {
