@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { attr, numAttr, boolAttr, xstringAttr } from './attr.js';
+import { attr, numAttr, boolAttr, dmlPercentAttr, xstringAttr } from './attr.js';
 
 // Mock Element interface for testing
 type MockElement = {
@@ -182,6 +182,28 @@ describe('numAttr', () => {
       expect(numAttr(element as any, 'whitespace')).toBe(42);
       expect(numAttr(element as any, 'tabs')).toBe(123);
     });
+  });
+});
+
+describe('dmlPercentAttr', () => {
+  const read = (value: string) => dmlPercentAttr(createMockElement({ val: value }) as any, 'val', -1);
+
+  it('reads thousandths of a percent, as Transitional OOXML writes them', () => {
+    expect(read('110000')).toBe(110);
+    expect(read('0')).toBe(0);
+    expect(read('-20000')).toBe(-20);
+  });
+
+  it('reads percentages with a sign, as Strict OOXML writes them', () => {
+    expect(read('110%')).toBe(110);
+    expect(read('0%')).toBe(0);
+    expect(read('-20.5%')).toBe(-20.5);
+  });
+
+  it('falls back when the attribute is missing or not a number', () => {
+    expect(dmlPercentAttr(createMockElement({}) as any, 'val', -1)).toBe(-1);
+    expect(read('abc')).toBe(-1);
+    expect(read('abc%')).toBe(-1);
   });
 });
 
