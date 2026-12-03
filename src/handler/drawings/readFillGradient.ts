@@ -73,9 +73,8 @@ export function readFillGradient (
   const flip = attr(elm, 'flip') as FlipAxis | undefined;
   if (flip) { fill.flip = flip; }
 
-  // If a fill will rotate along with a shape when the shape is rotated
-  const rotWithShape = boolAttr(elm, 'rotWithShape', false);
-  if (rotWithShape) { fill.rotWithShape = rotWithShape; }
+  const rotWithShape = boolAttr(elm, 'rotWithShape');
+  if (rotWithShape != null) { fill.rotWithShape = rotWithShape; }
 
   return fill;
 }

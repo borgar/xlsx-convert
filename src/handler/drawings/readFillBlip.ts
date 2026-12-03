@@ -26,9 +26,8 @@ export function readFillBlip (elm: Element | undefined | null, context: Conversi
     const dpi = numAttr(elm, 'dpi', 0);
     if (dpi) { out.dpi = dpi; }
 
-    // Specifies that the fill should rotate with the shape.
-    const rotWithShape = boolAttr(elm, 'rotWithShape', false);
-    if (rotWithShape) { out.rotWithShape = rotWithShape; }
+    const rotWithShape = boolAttr(elm, 'rotWithShape');
+    if (rotWithShape != null) { out.rotWithShape = rotWithShape; }
 
     const alphaModFix = blip?.querySelector('> alphaModFix');
     if (alphaModFix) { out.alpha = dmlPercentAttr(alphaModFix, 'amt', 100); }
