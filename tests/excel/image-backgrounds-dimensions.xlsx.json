@@ -309,6 +309,7 @@
                 "fill": {
                   "type": "blip",
                   "mediaId": "xl/media/image1.png",
+                  "rotWithShape": false,
                   "alpha": 32,
                   "stretchRect": { "t": -20, "l": -20, "b": -20, "r": -20 }
                 }
