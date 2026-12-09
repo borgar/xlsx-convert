@@ -52,7 +52,8 @@ export function handlerChart (dom: Document, context: ConversionContext, isChart
       addProp(chartSpace, 'textProps', readTextProps(elm, context));
     }
     // Not read: date1904 (dates use the workbook's date system), lang, clrMapOvr, pivotSource,
-    // protection, externalData, printSettings, userShapes, and extLst.
+    // protection, externalData, printSettings, and extLst. userShapes is read with the chart's
+    // relationships, in convertBinary.
   }
   return chartSpace as ChartSpace;
 }

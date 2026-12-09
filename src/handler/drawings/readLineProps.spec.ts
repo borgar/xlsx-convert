@@ -31,8 +31,8 @@ describe('readLineProps', () => {
     expect(parse('<ln cap="sq"/>')?.cap).toBe('square');
   });
 
-  it('assumes a square cap when the attribute is omitted', () => {
-    // ECMA-376: "If this attribute is omitted, then a value of square is assumed."
-    expect(parse('<ln w="9525"/>')?.cap).toBe('square');
+  it('assumes a flat cap when the attribute is omitted, as Excel draws it', () => {
+    // ECMA-376 says a square cap is assumed, but Excel draws these lines flat
+    expect(parse('<ln w="9525"/>')?.cap).toBeUndefined();
   });
 });

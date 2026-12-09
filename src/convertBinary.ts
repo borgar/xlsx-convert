@@ -29,6 +29,7 @@ import { arrayBufferToDataUri } from './utils/arrayBufferToDataUri.ts';
 import { getMimeType } from './utils/getMimeType.ts';
 import { isLikelyGSExport } from './utils/isLikelyGSExport.ts';
 import { handlerChart } from './handler/chart.ts';
+import { handlerChartUserShapes } from './handler/chartUserShapes.ts';
 import { emptyGeoCache } from './handler/charts/emptyGeoCache.ts';
 import { dropMissingCharts } from './handler/drawings/dropMissingCharts.ts';
 import { convertChartSpace } from './handler/charts/convertChartSpace.ts';
@@ -408,6 +409,16 @@ export async function convertBinary (
             }
             else {
               chart = convertChartSpace(handlerChart(chartDom, context), context);
+              // the shapes drawn on the chart are in a part of their own, with its own relationships
+              const userShapesId = getFirstChild(chartDom.root, 'userShapes')?.getAttribute('r:id');
+              const userShapesRel = userShapesId ? context.drawingRels.find(r => r.id === userShapesId) : undefined;
+              if (chart && userShapesRel) {
+                context.drawingRels = await xlsx.readRels(userShapesRel.target);
+                const userShapes = handlerChartUserShapes(await xlsx.readXML(userShapesRel.target), context);
+                if (userShapes.length) {
+                  chart.userShapes = userShapes;
+                }
+              }
             }
           }
           catch (err) {
