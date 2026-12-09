@@ -186,7 +186,13 @@
     { "fontScheme": "minor", "fontSize": 12 }
   ],
   "tables": [],
-  "views": [ { "activeSheet": 1 } ],
+  "views": [
+    {
+      "activeSheet": 1,
+      "pos": [ 0, 38 ],
+      "size": [ 1728, 1079 ]
+    }
+  ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {

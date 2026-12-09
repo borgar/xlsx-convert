@@ -35,7 +35,10 @@
       "columns": [ { "name": "Col" } ]
     }
   ],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 163, 108 ],
+      "size": [ 1402, 872 ]
+    } ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {

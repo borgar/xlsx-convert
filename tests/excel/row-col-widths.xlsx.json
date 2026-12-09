@@ -246,7 +246,13 @@
   },
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
-  "views": [ { "activeSheet": 3 } ],
+  "views": [
+    {
+      "activeSheet": 3,
+      "pos": [ 0, 25 ],
+      "size": [ 1030, 875 ]
+    }
+  ],
   "themeId": "166925",
   "namedStyles": {
     "Normal": {

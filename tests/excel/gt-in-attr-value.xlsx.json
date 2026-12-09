@@ -23,7 +23,10 @@
   },
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 315, 102 ],
+      "size": [ 1382, 844 ]
+    } ],
   "externals": [
     {
       "name": "Data.xlsx",

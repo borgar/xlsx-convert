@@ -20,6 +20,13 @@ const HIDDEN: Record<string, 0 | 1 | 2> = {
   veryHidden: 2,
 };
 
+/**
+ * Converts twips to points.
+ */
+function twipsToPoints (twips: number): number {
+  return twips / 20;
+}
+
 export function handlerWorkbook (dom: Document, context: ConversionContext): Workbook {
   const wb: Workbook = {
     name: context.filename,
@@ -126,17 +133,31 @@ export function handlerWorkbook (dom: Document, context: ConversionContext): Wor
   // multiple workbook views (window arrangements), though most files only have one.
   const workbookViews = dom.querySelectorAll('bookViews > workbookView');
   const views: WorkbookView[] = workbookViews.map(view => {
+    const jsfView: WorkbookView = {};
     const activeSheet = toInt(numAttr(view, 'activeTab'));
     if (isSafeInt(activeSheet) && activeSheet >= 0) {
-      return { activeSheet };
+      jsfView.activeSheet = activeSheet;
     }
-    else {
-      return {};
+
+    const x = toInt(numAttr(view, 'xWindow'));
+    const y = toInt(numAttr(view, 'yWindow'));
+    if (isSafeInt(x) && isSafeInt(y)) {
+      jsfView.pos = [ twipsToPoints(x), twipsToPoints(y) ];
     }
+
+    const w = toInt(numAttr(view, 'windowWidth'));
+    const h = toInt(numAttr(view, 'windowHeight'));
+    // Excel won't let you create a window smaller than 10000x5700 twips on a Mac (500x285px), so
+    // these minimum values are those with a ~10% buffer.
+    if (isSafeInt(w) && w >= 9000 && isSafeInt(h) && h >= 5000) {
+      jsfView.size = [ twipsToPoints(w), twipsToPoints(h) ];
+    }
+
+    return jsfView;
   });
-  // Workbook views can store many settings, but we only extract `activeTab` currently. This means
-  // we may produce views with no useful data (empty objects). We still store the array so that the
-  // indices continue to align with worksheet view references.
+  // Workbook views can store many settings, not all supported by JSF. This means we may produce
+  // views with no useful data (empty objects). We still store the array so that the indices
+  // continue to align with worksheet view references.
   if (views.length) {
     wb.views = views;
   }

@@ -79,7 +79,7 @@
     "@borgar/fx": "~5.1.4",
     "@borgar/simple-xml": "~3.0.1",
     "@borgar/zip": "~1.1.1",
-    "@jsfkit/types": "~2.9.0",
+    "@jsfkit/types": "~2.9.1",
     "@jsfkit/utils": "~1.4.0",
     "numfmt": "~4.1.5"
   },

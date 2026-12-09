@@ -153,7 +153,10 @@
   },
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 173, 163 ],
+      "size": [ 1203, 689 ]
+    } ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {

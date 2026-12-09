@@ -301,7 +301,10 @@
     }
   ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 361, 143 ],
+      "size": [ 1497, 1183 ]
+    } ],
   "theme": {
     "name": "Integral",
     "colorScheme": {

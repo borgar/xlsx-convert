@@ -1315,7 +1315,13 @@
     }
   ],
   "tables": [],
-  "views": [ { "activeSheet": 4 } ],
+  "views": [
+    {
+      "activeSheet": 4,
+      "pos": [ 497, 30 ],
+      "size": [ 1005, 1186 ]
+    }
+  ],
   "themeId": "166925",
   "diffStyles": [
     { "patternStyle": "none" },
