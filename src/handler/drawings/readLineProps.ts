@@ -19,8 +19,9 @@ export function readLineProps (elm: Element, context: ConversionContext): Line |
   const line: Line = {};
   addProp(line, 'width', numAttr(elm, 'w'));
   addProp(line, 'cmpd', LINECMPD[attr(elm, 'cmpd', 'sng')], 'sng');
-  // ECMA-376: when cap is omitted, a value of square is assumed.
-  addProp(line, 'cap', LINECAP[attr(elm, 'cap', 'sq')], 'butt');
+  // ECMA-376 says a line without a cap has a square cap, but Excel draws it flat, which is JSF's
+  // default, so it's left out.
+  addProp(line, 'cap', LINECAP[attr(elm, 'cap', 'flat')], 'butt');
   addProp(line, 'align', LINEALIGN[attr(elm, 'algn', 'ctr')], 'center');
 
   elm.children.forEach(child => {

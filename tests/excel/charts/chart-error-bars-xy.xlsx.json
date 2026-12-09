@@ -165,7 +165,6 @@
                   "value": 0.5,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "FF0000" }
@@ -177,7 +176,6 @@
                   "value": 2,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "0000FF" }
@@ -255,7 +253,6 @@
                   "value": 2,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "0000FF" }
@@ -328,7 +325,6 @@
                   "value": 0.5,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "FF0000" }
@@ -340,7 +336,6 @@
                   "value": 2,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "0000FF" }
@@ -411,7 +406,6 @@
                   "value": 2,
                   "line": {
                     "width": 19050,
-                    "cap": "square",
                     "fill": {
                       "type": "solid",
                       "bg": { "type": "srgb", "value": "0000FF" }

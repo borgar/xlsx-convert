@@ -141,7 +141,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent1" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -151,7 +151,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent2" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -161,7 +161,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent3" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -171,7 +171,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent4" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -181,7 +181,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent5" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -191,7 +191,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent6" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -205,7 +205,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -219,7 +219,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -233,7 +233,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -247,7 +247,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -261,7 +261,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -275,7 +275,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -292,7 +292,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -309,7 +309,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -326,7 +326,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               }
             ]

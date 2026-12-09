@@ -242,7 +242,7 @@ describe('convertChartSpace', () => {
   it('drops markers that are what Excel draws automatically for the series\' c:idx', () => {
     const color = '<a:schemeClr val="accent2"><a:lumMod val="60000"/></a:schemeClr>';
     const auto = '<c:marker><c:symbol val="dot"/><c:size val="5"/><c:spPr>' +
-      `<a:solidFill>${color}</a:solidFill><a:ln w="9525" cap="sq"><a:solidFill>${color}</a:solidFill></a:ln>` +
+      `<a:solidFill>${color}</a:solidFill><a:ln w="9525"><a:solidFill>${color}</a:solidFill></a:ln>` +
       '</c:spPr></c:marker>';
     const chart = convert(
       series(7, 'B', auto) +
@@ -258,7 +258,7 @@ describe('convertChartSpace', () => {
   it('drops an automatic x marker, which has no fill', () => {
     const color = '<a:schemeClr val="accent4"/>';
     const marker = '<c:marker><c:symbol val="x"/><c:spPr><a:noFill/>' +
-      `<a:ln w="9525" cap="sq"><a:solidFill>${color}</a:solidFill></a:ln></c:spPr></c:marker>`;
+      `<a:ln w="9525"><a:solidFill>${color}</a:solidFill></a:ln></c:spPr></c:marker>`;
     const chart = convert(series(3, 'B', marker) + '<c:marker val="1"/>');
     expect(chart.plots[0].series![0].marker).toBeUndefined();
   });

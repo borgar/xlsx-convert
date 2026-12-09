@@ -99,9 +99,9 @@ export const JSF_SHAPE_DEFAULTS: ShapeDefaultsTable = (element, color) => {
     minorGridlines: { line: tx1(5, 95) },
     lineSeries: { fill: noFill(), line: { width: 28575, cap: 'round', fill: solid(color), join: 'round' } },
     filledSeries: { fill: solid(color), line: noLine() },
-    marker: { fill: solid(color), line: { width: 9525, cap: 'square', fill: solid(color) } },
+    marker: { fill: solid(color), line: { width: 9525, fill: solid(color) } },
     // x, star, and plus markers are drawn with their outline alone (confirmed in Excel)
-    strokeMarker: { fill: noFill(), line: { width: 9525, cap: 'square', fill: solid(color) } },
+    strokeMarker: { fill: noFill(), line: { width: 9525, fill: solid(color) } },
     trendline: { line: { width: 19050, cap: 'round', fill: solid(color), style: 'sysDot' } },
     errorBars: { line: tx1(65, 35) },
     connectorLines: { line: tx1(35, 65) },

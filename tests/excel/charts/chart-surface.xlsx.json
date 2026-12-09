@@ -152,7 +152,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent1" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -162,7 +162,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent2" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -172,7 +172,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent3" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -182,7 +182,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent4" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -192,7 +192,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent5" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -202,7 +202,7 @@
                     "type": "solid",
                     "bg": { "type": "theme", "value": "accent6" }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -216,7 +216,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -230,7 +230,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -244,7 +244,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -258,7 +258,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -272,7 +272,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -286,7 +286,7 @@
                       "transforms": [ { "type": "lumMod", "value": 60 } ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -303,7 +303,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -320,7 +320,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
@@ -337,7 +337,7 @@
                       ]
                     }
                   },
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               }
             ]
@@ -432,91 +432,91 @@
               {
                 "index": 0,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 1,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 2,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 3,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 4,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 5,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 6,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 7,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 8,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 9,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 10,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 11,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 12,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 13,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               },
               {
                 "index": 14,
                 "shape": {
-                  "line": { "cap": "square" }
+                  "line": {}
                 }
               }
             ]
