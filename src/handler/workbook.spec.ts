@@ -81,13 +81,11 @@ describe('handlerWorkbook', () => {
     ]);
   });
 
-  it('knows every name when converting name formulas', () => {
-    // [0]!x resolves to a sheet-scoped x when there's no workbook-scoped one, so all names must be
-    // collected before any name formula is converted, including names defined later.
+  it('reads [0]!x in a name formula as the workbook-scoped x only', () => {
     const { wb } = convertNames(
       '<definedName name="n">[0]!x</definedName>' +
       '<definedName name="x" localSheetId="1">5</definedName>',
     );
-    expect(wb.names?.find(d => d.name === 'n')?.value).toBe('Beta!x');
+    expect(wb.names?.find(d => d.name === 'n')?.value).toBe('x');
   });
 });

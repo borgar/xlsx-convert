@@ -54,8 +54,7 @@ export function handlerWorkbook (dom: Document, context: ConversionContext): Wor
       });
     });
 
-  // Collect every name before normalizing any formulas, so formulas in defined names can refer to
-  // other names. Names are unique per scope and case-insensitive: keep the first of any duplicates.
+  // Names are unique per scope and case-insensitive: keep the first of any duplicates.
   const seen = new Set<string>();
   const formulas = new Map<DefinedName, string>();
   dom.getElementsByTagName('definedName')
@@ -81,8 +80,11 @@ export function handlerWorkbook (dom: Document, context: ConversionContext): Wor
         }
       }
     });
+  // In a defined name's formula, [0]!x means only a workbook-scoped x: unlike in a cell, it never
+  // falls back to a sheet-scoped x. So the names are left out of the context here.
+  const nameContext = { externalLinks: context.externalLinks, filename: context.filename };
   for (const [ name, formula ] of formulas) {
-    name.value = normalizeFormula(formula, context);
+    name.value = normalizeFormula(formula, nameContext);
   }
 
   const pr = dom.querySelectorAll('workbook > workbookPr')[0];
