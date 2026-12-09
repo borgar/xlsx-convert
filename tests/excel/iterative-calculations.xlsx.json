@@ -82,7 +82,10 @@
     }
   ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 193, 118 ],
+      "size": [ 1221, 886 ]
+    } ],
   "themeId": "166925",
   "namedStyles": {
     "Normal": {

@@ -68,7 +68,10 @@
       ]
     }
   ],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 501, 38 ],
+      "size": [ 1011, 679 ]
+    } ],
   "externals": [
     {
       "name": "names.xlsx",

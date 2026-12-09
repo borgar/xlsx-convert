@@ -92,7 +92,10 @@
     { "fontScheme": "minor", "fontSize": 12, "bold": true }
   ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 814, 332 ],
+      "size": [ 1240, 831 ]
+    } ],
   "themeId": "166925",
   "namedStyles": {
     "Normal": {

@@ -21,7 +21,10 @@
   },
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 467, 156 ],
+      "size": [ 1426, 992 ]
+    } ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {

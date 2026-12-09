@@ -1938,7 +1938,13 @@
       ]
     }
   ],
-  "views": [ { "activeSheet": 1 } ],
+  "views": [
+    {
+      "activeSheet": 1,
+      "pos": [ 98, 116 ],
+      "size": [ 1443, 1240 ]
+    }
+  ],
   "themeId": "166925",
   "diffStyles": [
     { "numberFormat": "General" },

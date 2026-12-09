@@ -1079,7 +1079,10 @@
   },
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 0, 544 ],
+      "size": [ 1884, 851 ]
+    } ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {

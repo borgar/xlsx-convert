@@ -74,7 +74,10 @@
       }
     }
   ],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 576, 295 ],
+      "size": [ 741, 643 ]
+    } ],
   "themeId": "202300",
   "diffStyles": [
     { "numberFormat": "General" },

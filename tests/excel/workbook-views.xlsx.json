@@ -59,8 +59,16 @@
   "styles": [ { "fontScheme": "minor", "fontSize": 12 } ],
   "tables": [],
   "views": [
-    { "activeSheet": 1 },
-    { "activeSheet": 2 }
+    {
+      "activeSheet": 1,
+      "pos": [ 251, 164 ],
+      "size": [ 1402, 872 ]
+    },
+    {
+      "activeSheet": 2,
+      "pos": [ 781, 95 ],
+      "size": [ 1382, 847 ]
+    }
   ],
   "themeId": "202300",
   "namedStyles": {

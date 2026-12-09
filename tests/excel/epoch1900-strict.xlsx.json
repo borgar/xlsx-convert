@@ -54,7 +54,10 @@
     }
   ],
   "tables": [],
-  "views": [ {} ],
+  "views": [ {
+      "pos": [ 10, 25 ],
+      "size": [ 1431, 563 ]
+    } ],
   "themeId": "202300",
   "namedStyles": {
     "Normal": {
