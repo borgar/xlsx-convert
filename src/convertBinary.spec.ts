@@ -315,19 +315,27 @@ describe('convertBinary', () => {
       }
     });
 
-    test('in a defined name, falls back to a sheet-scoped name like a cell does', async () => {
+    test('in a defined name, never falls back to a sheet-scoped name', async () => {
       const names = '<definedName name="n">[0]!x</definedName>' +
         '<definedName name="x" localSheetId="0">5</definedName>';
       const wb = await convertBinary(await withNamesAndFormula(names, '[0]!x'), 'numbers.xlsx');
-      expect(wb.names?.find(d => d.name === 'n')?.value).toBe('Sheet1!x');
+      expect(wb.names?.find(d => d.name === 'n')?.value).toBe('numbers.xlsx!x');
       expect(wb.formulas?.[wb.sheets[0].cells.B1.f as number]).toBe('Sheet1!x');
     });
 
-    test('in a sheet-scoped defined name, falls back too', async () => {
-      const names = '<definedName name="n" localSheetId="0">[0]!x</definedName>' +
-        '<definedName name="x" localSheetId="0">5</definedName>';
-      const wb = await convertBinary(await withNamesAndFormula(names, '[0]!x'), 'numbers.xlsx');
-      expect(wb.names?.find(d => d.name === 'n')?.value).toBe('Sheet1!x');
+    test('in a sheet-scoped defined name, never falls back either', async () => {
+      const names = '<definedName name="x" localSheetId="0">Sheet1!$A$1</definedName>' +
+        '<definedName name="n" localSheetId="0">[0]!x</definedName>';
+      const wb = await convertBinary(await withNamesAndFormula(names, 'Sheet1!n'), 'numbers.xlsx');
+      expect(wb.names?.find(d => d.name === 'n')?.value).toBe('numbers.xlsx!x');
+    });
+
+    test('in a defined name, reads a workbook-scoped name listed after a sheet-scoped one', async () => {
+      const names = '<definedName name="x" localSheetId="0">Sheet1!$A$1</definedName>' +
+        '<definedName name="n" localSheetId="0">[0]!x</definedName>' +
+        '<definedName name="x">7</definedName>';
+      const wb = await convertBinary(await withNamesAndFormula(names, 'Sheet1!n'), 'numbers.xlsx');
+      expect(wb.names?.find(d => d.name === 'n')?.value).toBe('numbers.xlsx!x');
     });
   });
 
