@@ -47,7 +47,12 @@ describe('convertBinary', () => {
       formulas: [],
       names: [],
       tables: [],
-      views: [ {} ],
+      views: [
+        {
+          pos: [ 1080, 342 ],
+          size: [ 1292, 728 ],
+        },
+      ],
       namedStyles: {
         Normal: { builtinId: 0, name: 'Normal', fontScheme: 'minor', fontSize: 12 },
         Percent: { builtinId: 5, name: 'Percent', fontScheme: 'minor', fontSize: 12, numberFormat: '0%' },
