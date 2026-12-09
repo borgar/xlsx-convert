@@ -76,7 +76,7 @@
   "author": "Borgar Þorsteinsson <borgar@borgar.net> (http://borgar.net/)",
   "license": "MIT",
   "dependencies": {
-    "@borgar/fx": "~5.1.4",
+    "@borgar/fx": "~5.1.6",
     "@borgar/simple-xml": "~3.0.1",
     "@borgar/zip": "~1.1.1",
     "@jsfkit/types": "~2.9.1",
@@ -91,11 +91,11 @@
     "eslint": "~10.16.0",
     "globals": "~17.15.0",
     "tinybench": "~6.2.5",
-    "tsdown": "~0.23.8",
+    "tsdown": "~0.23.9",
     "typedoc": "~0.28.20",
     "typedoc-plugin-markdown": "~4.14.1",
     "typescript": "~6.0.3",
-    "typescript-eslint": "~8.74.0",
+    "typescript-eslint": "~8.75.0",
     "vitest": "~5.1.2"
   },
   "allowScripts": {
