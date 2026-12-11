@@ -142,6 +142,29 @@ const TRIM_OPS: Record<string, TrimTypes> = {
   '_TRO_TRAILING': 'tail',
 };
 
+// The range operator of each kind of trim, as fx writes it.
+const TRIM_RANGE_OPS: Record<TrimTypes, string> = { both: '.:.', head: '.:', tail: ':.' };
+
+/**
+ * Adds a trim to an R1C1 reference's text, leaving the rest of it as it is: a range's `:` becomes
+ * the trim's range operator, and a single reference becomes the range from itself to itself.
+ *
+ * Writing the reference again from its parts would lose how fx wrote it: inside LET and LAMBDA the
+ * own row or column is `R[0]` or `C[0]`, which would come out as a lone `R` or `C`, a name there.
+ * Sheet names can't contain `:`, so the first one is the range operator.
+ */
+function trimR1C1Text (value: string, trim: TrimTypes): string {
+  const op = TRIM_RANGE_OPS[trim];
+  const colon = value.indexOf(':');
+  if (colon >= 0) {
+    return value.slice(0, colon) + op + value.slice(colon + 1);
+  }
+  // the reference part follows the sheet prefix, if there's one
+  const bang = value.lastIndexOf('!');
+  const ref = value.slice(bang + 1);
+  return value + op + ref;
+}
+
 export function normalizeFormulaTokens (tokens: Token[], wb?: ConversionContextSubset | null, r1c1 = false): Token[] {
   const outTokens = [];
 
@@ -175,7 +198,14 @@ export function normalizeFormulaTokens (tokens: Token[], wb?: ConversionContextS
         if (j >= 0) {
           const subExpression = trimExpression(tokens.slice(i + 2, j));
           if (subExpression.length === 1 && isRange(subExpression[0])) {
-            r = updateRangeToken(subExpression[0], TRIM_OPS[t.value], wb, r1c1);
+            const range = subExpression[0];
+            // an R1C1 reference without a workbook only needs its trim, so its text is kept
+            if (r1c1 && !parseR1C1Ref(range.value)?.workbookName) {
+              r = { ...range, value: trimR1C1Text(range.value, TRIM_OPS[t.value]) };
+            }
+            else {
+              r = updateRangeToken(range, TRIM_OPS[t.value], wb, r1c1);
+            }
             i = j;
           }
         }
@@ -197,6 +227,12 @@ export function normalizeFormulaTokens (tokens: Token[], wb?: ConversionContextS
       // in that external references are braced indexes into a links list, using
       // `[2]Sheet1!A1`, rather than including a name `[Workbook.xlsx]Sheet1!A1`
       if (t.value.includes('[')) {
+        // An R1C1 reference has brackets for its relative offsets too. Only one with a workbook
+        // needs rewriting: writing any other again could change it, as `R[0]` would become `R`.
+        if (r1c1 && t.type !== tokenTypes.REF_STRUCT && !parseR1C1Ref(t.value)?.workbookName) {
+          outTokens.push(t);
+          continue;
+        }
         try {
           if (t.type === tokenTypes.REF_STRUCT) {
             const ref = parseStructRef(t.value)!;

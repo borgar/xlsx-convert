@@ -1,4 +1,5 @@
 import { type Token, tokenize, translateTokensToR1C1, translateTokensToA1, stringifyTokens } from '@borgar/fx/xlsx';
+import { removeInternalPrefixes } from './utils/removeInternalPrefixes.ts';
 
 export class RelativeFormula {
   anchorA1: string;
@@ -15,7 +16,7 @@ export class RelativeFormula {
       return this.relative;
     }
     const tokens = tokenize(this.formula, { allowTernary: true });
-    this.relative = translateTokensToR1C1(tokens, this.anchorA1);
+    this.relative = translateTokensToR1C1(removeInternalPrefixes(tokens), this.anchorA1);
     return this.relative;
   }
 

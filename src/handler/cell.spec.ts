@@ -90,3 +90,39 @@ describe('handlerCell formula escapes', () => {
     expect(second?.f).toBe('A2&"A"');
   });
 });
+
+describe('handlerCell R1C1 formulas', () => {
+  function r1c1Context (): ConversionContext {
+    const ctx = contextWithStyles([ {} ]);
+    ctx.options.cellFormulas = false;
+    ctx._shared = new Map();
+    ctx._arrayFormula = [];
+    return ctx;
+  }
+  function formulaOf (cell: ReturnType<typeof parseCell>, ctx: ConversionContext) {
+    return [ ...ctx._formulasR1C1.list() ][cell?.f as unknown as number];
+  }
+
+  it('keeps a reference to the formula\'s own row or column inside LET', () => {
+    // a lone R or C would read as a name inside LET
+    const ctx = r1c1Context();
+    const row = parseCell('<c r="B11"><f>_xlfn.LET(_xlpm.x,1,ROW(11:11))</f><v>11</v></c>', 'B11', ctx);
+    const col = parseCell('<c r="B21"><f>_xlfn.LET(_xlpm.k,1,SUM(Data!B:B)+_xlpm.k)</f><v>1</v></c>', 'B21', ctx);
+    expect(formulaOf(row, ctx)).toBe('LET(x,1,ROW(R[0]))');
+    expect(formulaOf(col, ctx)).toBe('LET(k,1,SUM(Data!C[0])+k)');
+  });
+
+  it('keeps a reference to the own row or column inside LET in a shared formula', () => {
+    const ctx = r1c1Context();
+    const first = parseCell('<c r="B11"><f t="shared" ref="B11:B12" si="0">_xlfn.LET(_xlpm.x,1,ROW(11:11))</f></c>', 'B11', ctx);
+    const second = parseCell('<c r="B12"><f t="shared" si="0"/></c>', 'B12', ctx);
+    expect(formulaOf(first, ctx)).toBe('LET(x,1,ROW(R[0]))');
+    expect(formulaOf(second, ctx)).toBe('LET(x,1,ROW(R[0]))');
+  });
+
+  it('writes the own row or column as a lone R or C outside LET', () => {
+    const ctx = r1c1Context();
+    const cell = parseCell('<c r="B21"><f>SUM(B:B)</f><v>1</v></c>', 'B21', ctx);
+    expect(formulaOf(cell, ctx)).toBe('SUM(C)');
+  });
+});

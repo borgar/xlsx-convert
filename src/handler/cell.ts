@@ -12,6 +12,7 @@ import { UnsupportedError } from '../errors.ts';
 import { ERROR_NAMES } from '../constants.ts';
 import { getFirstChild } from '../utils/getFirstChild.ts';
 import { parseTimeToSerial } from '../utils/parseTimeToSerial.ts';
+import { removeInternalPrefixes } from '../utils/removeInternalPrefixes.ts';
 
 export const relevantStyle = (obj?: Record<string, any>): boolean => {
   if (!obj) {
@@ -41,7 +42,7 @@ function prepFormula (formula: string | RelativeFormula, cellId: string, context
       let tokens: Token[];
       if (typeof formula === 'string') {
         tokens = tokenize(formula, { allowTernary: true });
-        tokens = translateTokensToR1C1(tokens, cellId);
+        tokens = translateTokensToR1C1(removeInternalPrefixes(tokens), cellId);
         tokens = normalizeFormulaTokens(tokens, context, true);
       }
       else {
