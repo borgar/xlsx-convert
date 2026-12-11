@@ -53,7 +53,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -62,7 +65,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     }
   ],

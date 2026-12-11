@@ -180,7 +180,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt1",
-        "transforms": [ { "type": "shade", "value": 95.00106814783166 } ]
+        "transforms": [ { "type": "lumMod", "value": 95.00106814783166 } ]
       }
     },
     {
@@ -189,7 +189,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk1",
-        "transforms": [ { "type": "tint", "value": 50.0015259254738 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 50.0015259254738 },
+          { "type": "lumOff", "value": 49.9984740745262 }
+        ]
       }
     },
     {
@@ -198,7 +201,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt2",
-        "transforms": [ { "type": "shade", "value": 90.00213629566332 } ]
+        "transforms": [ { "type": "lumMod", "value": 90.00213629566332 } ]
       }
     },
     {
@@ -207,7 +210,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk2",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -216,7 +222,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent1",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -225,7 +234,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -234,7 +246,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent3",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -243,7 +258,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent4",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -252,7 +270,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent5",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -261,7 +282,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "tint", "value": 20.001831110568556 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 20.001831110568556 },
+          { "type": "lumOff", "value": 79.99816888943144 }
+        ]
       }
     },
     {
@@ -270,7 +294,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt1",
-        "transforms": [ { "type": "shade", "value": 85.00015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 85.00015259254738 } ]
       }
     },
     {
@@ -279,7 +303,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk1",
-        "transforms": [ { "type": "tint", "value": 65.00137333292642 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 65.00137333292642 },
+          { "type": "lumOff", "value": 34.99862666707358 }
+        ]
       }
     },
     {
@@ -288,7 +315,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt1",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -297,7 +324,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt1",
-        "transforms": [ { "type": "shade", "value": 65.00137333292642 } ]
+        "transforms": [ { "type": "lumMod", "value": 65.00137333292642 } ]
       }
     },
     {
@@ -306,7 +333,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt1",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -365,7 +392,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk1",
-        "transforms": [ { "type": "tint", "value": 75.0022888882107 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 75.0022888882107 },
+          { "type": "lumOff", "value": 24.9977111117893 }
+        ]
       }
     },
     {
@@ -374,7 +404,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk1",
-        "transforms": [ { "type": "tint", "value": 85.00015259254738 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 85.00015259254738 },
+          { "type": "lumOff", "value": 14.999847407452622 }
+        ]
       }
     },
     {
@@ -383,7 +416,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk1",
-        "transforms": [ { "type": "tint", "value": 95.00106814783166 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 95.00106814783166 },
+          { "type": "lumOff", "value": 4.99893185216834 }
+        ]
       }
     },
     {
@@ -392,7 +428,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt2",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -401,7 +437,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt2",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -410,7 +446,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt2",
-        "transforms": [ { "type": "shade", "value": 25.0007629627369 } ]
+        "transforms": [ { "type": "lumMod", "value": 25.0007629627369 } ]
       }
     },
     {
@@ -419,7 +455,7 @@
       "fillColor": {
         "type": "theme",
         "value": "lt2",
-        "transforms": [ { "type": "shade", "value": 10.000915555284283 } ]
+        "transforms": [ { "type": "lumMod", "value": 10.000915555284283 } ]
       }
     },
     {
@@ -428,7 +464,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk2",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -437,7 +476,10 @@
       "fillColor": {
         "type": "theme",
         "value": "dk2",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -446,7 +488,7 @@
       "fillColor": {
         "type": "theme",
         "value": "dk2",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -455,7 +497,7 @@
       "fillColor": {
         "type": "theme",
         "value": "dk2",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -464,7 +506,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent1",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -473,7 +518,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent1",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -482,7 +530,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent1",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -491,7 +539,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent1",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -500,7 +548,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -509,7 +560,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -518,7 +572,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -527,7 +581,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent2",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -536,7 +590,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent3",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -545,7 +602,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent3",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -554,7 +614,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent3",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -563,7 +623,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent3",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -572,7 +632,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent4",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -581,7 +644,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent4",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -590,7 +656,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent4",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -599,7 +665,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent4",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -608,7 +674,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent5",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -617,7 +686,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent5",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -626,7 +698,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent5",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -635,7 +707,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent5",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {
@@ -644,7 +716,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "tint", "value": 40.00061037018951 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 40.00061037018951 },
+          { "type": "lumOff", "value": 59.99938962981049 }
+        ]
       }
     },
     {
@@ -653,7 +728,10 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "tint", "value": 60.00244148075809 } ]
+        "transforms": [
+          { "type": "lumMod", "value": 60.00244148075809 },
+          { "type": "lumOff", "value": 39.99755851924192 }
+        ]
       }
     },
     {
@@ -662,7 +740,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "shade", "value": 75.0022888882107 } ]
+        "transforms": [ { "type": "lumMod", "value": 75.0022888882107 } ]
       }
     },
     {
@@ -671,7 +749,7 @@
       "fillColor": {
         "type": "theme",
         "value": "accent6",
-        "transforms": [ { "type": "shade", "value": 50.0015259254738 } ]
+        "transforms": [ { "type": "lumMod", "value": 50.0015259254738 } ]
       }
     },
     {

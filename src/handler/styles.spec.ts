@@ -66,13 +66,14 @@ describe('handlerStyles fills', () => {
     } ]);
   });
 
-  it('reads theme colours with tint', () => {
+  it('reads theme colours with tint, as luminance transforms', () => {
+    // an XLSX tint works on HSL luminance, unlike DrawingML's tint and shade
     expect(fills(
       '<patternFill patternType="darkUp"><fgColor theme="4" tint="0.4"/><bgColor theme="1" tint="-0.25"/></patternFill>',
     )).toEqual([ {
       type: 'darkUp',
-      fg: { type: 'theme', value: 'accent1', transforms: [ { type: 'tint', value: 60 } ] },
-      bg: { type: 'theme', value: 'dk1', transforms: [ { type: 'shade', value: 75 } ] },
+      fg: { type: 'theme', value: 'accent1', transforms: [ { type: 'lumMod', value: 60 }, { type: 'lumOff', value: 40 } ] },
+      bg: { type: 'theme', value: 'dk1', transforms: [ { type: 'lumMod', value: 75 } ] },
     } ]);
   });
 

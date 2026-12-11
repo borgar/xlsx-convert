@@ -88,16 +88,21 @@ export function readColor (elm: Element | undefined | null, theme: Theme): Color
       return;
     }
 
-    // Convert the XLSX tint attribute to a shade or tint colour transform. XLSX tint is the
-    // proportion shifted towards white (positive) or black (negative), but the internal
-    // ColorTransform value uses the DrawingML convention: the percentage of the original
-    // colour to retain. So XLSX tint=0.4 ("add 40% white") becomes value=60 ("retain 60%").
+    // Convert the XLSX tint attribute to luminance transforms. An XLSX tint shifts the colour's HSL
+    // luminance towards white (positive) or black (negative), which lumMod and lumOff express
+    // exactly. DrawingML's tint and shade blend the colour in linear RGB instead, so they don't
+    // match an XLSX cell color tint.
     const tint = numAttr(elm, 'tint', 0);
     if (tint < 0) {
-      color.transforms = [ { type: 'shade', value: (1 + tint) * 100 } ];
+      color.transforms = [
+        { type: 'lumMod', value: (1 + tint) * 100 },
+      ];
     }
     else if (tint > 0) {
-      color.transforms = [ { type: 'tint', value: (1 - tint) * 100 } ];
+      color.transforms = [
+        { type: 'lumMod', value: (1 - tint) * 100 },
+        { type: 'lumOff', value: tint * 100 },
+      ];
     }
 
     return color;
