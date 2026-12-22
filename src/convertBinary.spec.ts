@@ -368,4 +368,87 @@ describe('convertBinary', () => {
       expect(withoutCache(kept)).toBe(withoutCache(original!));
     });
   });
+
+  describe('external link value metadata', () => {
+    test('resolves a cached external cell vm against host richData and metadata', async () => {
+      const bin = await readFileAsArrayBuffer('./tests/excel/external-refs.xlsx');
+      const zip = new ZipArchive(bin);
+      await zip.write(
+        'xl/richData/rdrichvaluestructure.xml',
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+        '<rvStructures xmlns="http://schemas.microsoft.com/office/spreadsheetml/2017/richdata" count="1">' +
+        '<s t="_error"><k n="errorType" t="i"/></s></rvStructures>',
+      );
+      await zip.write(
+        'xl/richData/rdrichvalue.xml',
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+        '<rvData xmlns="http://schemas.microsoft.com/office/spreadsheetml/2017/richdata" count="1">' +
+        '<rv s="0"><v>8</v></rv></rvData>',
+      );
+      await zip.write(
+        'xl/metadata.xml',
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+        '<metadata xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"' +
+        ' xmlns:xlrd="http://schemas.microsoft.com/office/spreadsheetml/2017/richdata"' +
+        ' xmlns:xda="http://schemas.microsoft.com/office/spreadsheetml/2017/dynamicarray">' +
+        '<metadataTypes count="2"><metadataType name="XLDAPR" cellMeta="1"/>' +
+        '<metadataType name="XLRICHVALUE"/></metadataTypes>' +
+        '<futureMetadata name="XLDAPR" count="1"><bk><extLst>' +
+        '<ext uri="{bdbb8cdc-fa1e-496e-a857-3c3f30c029c3}">' +
+        '<xda:dynamicArrayProperties fDynamic="1" fCollapsed="0"/></ext></extLst></bk></futureMetadata>' +
+        '<futureMetadata name="XLRICHVALUE" count="1"><bk><extLst>' +
+        '<ext uri="{3e2802c4-a4d2-4d8b-9148-e3be6c30e623}"><xlrd:rvb i="0"/></ext></extLst></bk></futureMetadata>' +
+        '<cellMetadata count="1"><bk><rc t="1" v="0"/></bk></cellMetadata>' +
+        '<valueMetadata count="1"><bk><rc t="2" v="0"/></bk></valueMetadata></metadata>',
+      );
+      const rels = (await zip.readText('xl/_rels/workbook.xml.rels'))!;
+      await zip.write(
+        'xl/_rels/workbook.xml.rels',
+        rels.replace(
+          '</Relationships>',
+          '<Relationship Id="rId90" Type="http://schemas.microsoft.com/office/2017/06/relationships/rdRichValueStructure"' +
+          ' Target="richData/rdrichvaluestructure.xml"/>' +
+          '<Relationship Id="rId91" Type="http://schemas.microsoft.com/office/2017/06/relationships/rdRichValue"' +
+          ' Target="richData/rdrichvalue.xml"/></Relationships>',
+        ),
+      );
+      const extXml = (await zip.readText('xl/externalLinks/externalLink1.xml'))!;
+      await zip.write(
+        'xl/externalLinks/externalLink1.xml',
+        extXml.replace('<cell r="A1"><v>12</v></cell>', '<cell r="A1" t="e" vm="1"><v>#VALUE!</v></cell>'),
+      );
+
+      const wb = await convertBinary(zip.toArrayBuffer(), 'external-refs.xlsx');
+      expect(wb.externals?.[0].sheets[0].cells.A1).toEqual({ t: 'e', v: '#SPILL!' });
+    });
+
+    test('converts a cached external cell whose vm points at XLMDX metadata', async () => {
+      const bin = await readFileAsArrayBuffer('./tests/excel/external-refs.xlsx');
+      const zip = new ZipArchive(bin);
+      await zip.write(
+        'xl/metadata.xml',
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+        '<metadata xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"' +
+        ' xmlns:xda="http://schemas.microsoft.com/office/spreadsheetml/2017/dynamicarray">' +
+        '<metadataTypes count="2"><metadataType name="XLDAPR" cellMeta="1"/>' +
+        '<metadataType name="XLMDX"/></metadataTypes>' +
+        '<metadataStrings count="1"><s v="[Measures].[Amount]"/></metadataStrings>' +
+        '<mdxMetadata count="1"><mdx n="0" f="v"><t c="1"><n x="0"/></t></mdx></mdxMetadata>' +
+        '<futureMetadata name="XLDAPR" count="1"><bk><extLst>' +
+        '<ext uri="{bdbb8cdc-fa1e-496e-a857-3c3f30c029c3}">' +
+        '<xda:dynamicArrayProperties fDynamic="1" fCollapsed="0"/></ext></extLst></bk></futureMetadata>' +
+        '<cellMetadata count="1"><bk><rc t="1" v="0"/></bk></cellMetadata>' +
+        '<valueMetadata count="1"><bk><rc t="2" v="0"/></bk></valueMetadata></metadata>',
+      );
+      const extXml = (await zip.readText('xl/externalLinks/externalLink1.xml'))!;
+      await zip.write(
+        'xl/externalLinks/externalLink1.xml',
+        extXml.replace('<cell r="A1"><v>12</v></cell>', '<cell r="A1" vm="1"><v>12</v></cell>'),
+      );
+
+      const wb = await convertBinary(zip.toArrayBuffer(), 'external-refs.xlsx');
+      expect(wb.externals?.[0].sheets[0].cells.A1).toEqual({ v: 12 });
+      expect(wb.unsupported).toContain('cell-mdx');
+    });
+  });
 });
