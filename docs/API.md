@@ -381,6 +381,7 @@ CSV convertion options.
 type ConversionOptions = {
   cellFormulas?: boolean;
   imageCallback?: (data?: ArrayBuffer, filename?: string) => Promise<string | void> | string | void;
+  preferHyperlinkFormulas?: boolean;
   reportUnsupported?: boolean;
   resolveMdw?: MdwResolver;
   skipMerged?: boolean;
@@ -397,6 +398,7 @@ Convertion options
 | ------ | ------ | ------ | ------ |
 | <a id="cellformulas"></a> `cellFormulas?` | `boolean` | `false` | Formulas are attached to cells rather than being included as a separate list. |
 | <a id="imagecallback"></a> `imageCallback?` | (`data?`: `ArrayBuffer`, `filename?`: `string`) => `Promise`\<`string` \| `void`\> \| `string` \| `void` | `undefined` | Image reading callback. All read images are passed through this callback if it is provided. This is useful, for example, for extracting the images to disk. If the return value is a string, the value will be used in the images record on the workbook instead of the standard data-URI conversion. |
+| <a id="preferhyperlinkformulas"></a> `preferHyperlinkFormulas?` | `boolean` | `false` | Omit the manual link on a cell whose formula calls HYPERLINK. |
 | <a id="reportunsupported"></a> `reportUnsupported?` | `boolean` | `true` | Include a list of features found on the workbook that the application did not convert to JSF |
 | <a id="resolvemdw"></a> `resolveMdw?` | [`MdwResolver`](#type-aliasesmdwresolvermd) | `undefined` | Resolve the Max Digit Width (in pixels) for the workbook's Normal font, used to convert column widths from OOXML character units to pixels. Returning null/undefined defers to the built-in table (Aptos Narrow, Calibri, Arial); unknown fonts then fall back to MDW 6 (and warn). Supply this to size columns correctly for fonts outside the table. |
 | <a id="skipmerged"></a> `skipMerged?` | `boolean` | `true` | Skip cells that are a part of merges. |

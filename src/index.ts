@@ -16,6 +16,11 @@ export type ConversionOptions = {
    */
   cellFormulas?: boolean;
   /**
+   * Omit the manual link on a cell whose formula calls HYPERLINK.
+   * @defaultValue false
+   */
+  preferHyperlinkFormulas?: boolean;
+  /**
    * Drop cells that have a style but no value or formula, unless the style is visible (fill, border, etc.).
    * @defaultValue false
    */
@@ -59,6 +64,7 @@ export type { MdwResolver } from './utils/mdw.ts';
  * @param options Conversion options
  * @param [options.skipMerged] Skip any redundant cells that are a part of merges.
  * @param [options.cellFormulas] Formulas are attached to cells rather than being included separately.
+ * @param [options.preferHyperlinkFormulas] Omit manual links on cells whose formulas call HYPERLINK.
  * @param [options.skipStyledEmptyCells] Drop cells that carry a style but no value/formula/data table.
  * @return A JSON spreadsheet object.
  */

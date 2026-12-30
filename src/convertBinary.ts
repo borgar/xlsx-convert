@@ -128,6 +128,7 @@ export type Workbook = JSFWorkbook & {
 const DEFAULT_OPTIONS: ConversionOptions = {
   skipMerged: true,
   cellFormulas: false,
+  preferHyperlinkFormulas: false,
   skipStyledEmptyCells: false,
   reportUnsupported: true,
 };
