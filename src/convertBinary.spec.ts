@@ -266,6 +266,45 @@ describe('convertBinary', () => {
     });
   });
 
+  describe('preferHyperlinkFormulas', () => {
+    async function withFormulas (a1: string, a2: string) {
+      const zip = new ZipArchive(await readFileAsArrayBuffer('./tests/excel/hyperlinks.xlsx'));
+      const path = 'xl/worksheets/sheet1.xml';
+      const xml = await zip.readText(path);
+      // A1 and A2 already have manual links in this workbook.
+      await zip.write(path, xml!.replace(/<sheetData>.*?<\/sheetData>/s, `<sheetData>
+        <row r="1"><c r="A1" t="str">${a1}<v>first</v></c></row>
+        <row r="2"><c r="A2" t="str">${a2}<v>second</v></c></row>
+      </sheetData>`));
+      return zip.toArrayBuffer();
+    }
+
+    test.each([ false, true ])('only discards links for calls (cellFormulas: %s)', async cellFormulas => {
+      const bin = await withFormulas(
+        '<f>IF(TRUE,Hyperlink("https://example.org/","first"),"")</f>',
+        '<f>CONCAT("HYPERLINK(","second")</f>',
+      );
+      const original = await convertBinary(bin, 'links.xlsx', { cellFormulas });
+      const { A1, A2 } = original.sheets[0].cells;
+      expect(A1.l).toBe('http://example.com/');
+      expect(A2.l).toBe('http://example.com/');
+      const wb = await convertBinary(bin, 'links.xlsx', { cellFormulas, preferHyperlinkFormulas: true });
+      expect(wb.sheets[0].cells.A1).toEqual({ v: 'first', f: A1.f });
+      expect(wb.sheets[0].cells.A2).toEqual(A2);
+      expect(wb.formulas).toEqual(original.formulas);
+    });
+
+    test.each([ false, true ])('resolves shared formulas (cellFormulas: %s)', async cellFormulas => {
+      const bin = await withFormulas(
+        '<f t="shared" si="0" ref="A1:A2">HYPERLINK(B1)</f>',
+        '<f t="shared" si="0"/>',
+      );
+      const wb = await convertBinary(bin, 'links.xlsx', { cellFormulas, preferHyperlinkFormulas: true });
+      expect(wb.sheets[0].cells.A1).not.toHaveProperty('l');
+      expect(wb.sheets[0].cells.A2).not.toHaveProperty('l');
+    });
+  });
+
   describe('skipStyledEmptyCells', () => {
     // Style 1 in numbers.xlsx is numFmt-only (no fill/border), i.e. not "visible".
     // Inject a value-less <c r="B1" s="1"/> to make a style-only cell.

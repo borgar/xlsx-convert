@@ -291,7 +291,7 @@ export function handlerWorksheet (
         const cellPos = fromA1(lastId ?? 'A' + r)!;
         id = toA1((cellPos.left || 0) + 1, cellPos.top || 0);
       }
-      const c = handlerCell(d, id, context);
+      const c = handlerCell(d, id, context, hyperLinks.get(id));
       if (context.options.skipMerged && merges.length) {
         const pos = fromA1(id);
         const cellRow = pos?.top ?? -1;
@@ -310,9 +310,6 @@ export function handlerWorksheet (
         }
       }
       if (c) {
-        if (hyperLinks.has(id)) {
-          c.l = hyperLinks.get(id);
-        }
         sheet.cells[id] = c;
       }
       lastId = id;

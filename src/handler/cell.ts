@@ -1,4 +1,4 @@
-import { tokenize, translateTokensToR1C1, stringifyTokens, type Token } from '@borgar/fx/xlsx';
+import { isFunction, tokenize, translateTokensToR1C1, stringifyTokens, type Token } from '@borgar/fx/xlsx';
 import { Element } from '@borgar/simple-xml';
 import { toInt, toNum } from '../utils/typecast.ts';
 import { attr, boolAttr, numAttr } from '../utils/attr.ts';
@@ -55,8 +55,20 @@ function prepFormula (formula: string | RelativeFormula, cellId: string, context
   }
 }
 
+function callsHyperlink (formula: string | RelativeFormula): boolean {
+  const tokens = typeof formula === 'string'
+    ? removeInternalPrefixes(tokenize(formula, { allowTernary: true }))
+    : formula.getR1C1Tokens();
+  return tokens.some(t => isFunction(t) && t.value.toUpperCase() === 'HYPERLINK');
+}
+
 // ECMA - 18.3.1.4 (Cell)
-export function handlerCell (node: Element, address: string, context: ConversionContext): Cell | undefined {
+export function handlerCell (
+  node: Element,
+  address: string,
+  context: ConversionContext,
+  link?: string,
+): Cell | undefined {
   const cell: Cell = {};
   // FIXME: these props are scoped by the sheet but exist on the WB object
   //        during processing and are wiped per-sheet
@@ -160,6 +172,7 @@ export function handlerCell (node: Element, address: string, context: Conversion
     }
   }
 
+  let resolvedFormula: string | RelativeFormula | undefined;
   if (fNode) {
     const formula = unescape(fNode.textContent);
     // .t (Formula Type): [ array | dataTable | normal | shared ]
@@ -184,7 +197,7 @@ export function handlerCell (node: Element, address: string, context: Conversion
       if (!numAttr(node, 'cm')) {
         cell.cse = true;
       }
-      cell.f = prepFormula(formula, address, context);
+      resolvedFormula = formula;
     }
     // shared for shared formula
     else if (formulaType === 'shared') {
@@ -196,13 +209,9 @@ export function handlerCell (node: Element, address: string, context: Conversion
       const shareGroupIndex = numAttr(fNode, 'si');
       if (shareGroupIndex != null) {
         if (!sharedF.has(shareGroupIndex)) {
-          const relF = new RelativeFormula(formula, address);
-          sharedF.set(shareGroupIndex, relF);
-          cell.f = prepFormula(relF, address, context);
+          sharedF.set(shareGroupIndex, new RelativeFormula(formula, address));
         }
-        else {
-          cell.f = prepFormula(sharedF.get(shareGroupIndex)!, address, context);
-        }
+        resolvedFormula = sharedF.get(shareGroupIndex);
       }
     }
     // dataTable for data table formula
@@ -227,8 +236,18 @@ export function handlerCell (node: Element, address: string, context: Conversion
       }
     }
     else {
-      cell.f = prepFormula(formula, address, context);
+      resolvedFormula = formula;
     }
+  }
+
+  if (resolvedFormula !== undefined) {
+    cell.f = prepFormula(resolvedFormula, address, context);
+  }
+  if (
+    link !== undefined &&
+    !(context.options.preferHyperlinkFormulas && resolvedFormula && callsHyperlink(resolvedFormula))
+  ) {
+    cell.l = link;
   }
 
   // decode the _xHHHH_ escapes of ST_Xstring
